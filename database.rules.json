@@ -1,0 +1,17 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "game": {
+      ".read": true,
+      ".write": true,
+      "recipients": {
+        "$name": { ".validate": "newData.val() === true" }
+      },
+      "spun": {
+        "$name": { ".validate": "newData.val() === true" }
+      },
+      "$other": { ".validate": false }
+    }
+  }
+}
